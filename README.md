@@ -41,7 +41,10 @@ Before running the project, you need to set up the environment variables.
 2. **Frontend**: Ensure you have valid API keys (like Google Maps) configured in your frontend code or environment files if applicable.
 
 ## 🏃 Run the Project
-
+0. Clone the Repo
+   ```
+   git clone https://github.com/jbittu/RideFlow-App.git
+   ```
 
 ### Backend
 
