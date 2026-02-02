@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+motor
+python-socketio
+python-multipart
+pydantic[email]
+pydantic-settings
+passlib[bcrypt]
+python-jose[cryptography]
+httpx
+python-dotenv
